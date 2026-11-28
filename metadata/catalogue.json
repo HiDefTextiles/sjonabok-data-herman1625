@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-herman1625",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10548044g",
+  "object": {
+    "code": "herman1625",
+    "title": "Ein new Künstlich Modelbuch mitt Broser Mühe und Sonderm vleis auss ansehenlichen Frawen Zimern, auch sonsten bey andern Kunstreichen, Matronen und Jungfrawen zusammen cologirt und ins Küpfer gebracht durch Georg Herman : In Verlegung Balthasar Laymoyens Kunsthentlers in Nürnberg, anno 1625, cum priv. S. C. Mayest",
+    "author": "",
+    "publisher": "Balthasar Laymoyens",
+    "place": "Nuremberg",
+    "year": 1625,
+    "first_edition": "",
+    "holder": "Bibliothèque nationale de France",
+    "accession": "btv1b10548044g",
+    "record_url": "https://gallica.bnf.fr/ark:/12148/btv1b10548044g",
+    "rights": "Public-domain designs. Source scans linked only.",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 18 draft grids",
+    "work_group": "herman-modelbuch",
+    "notes": "Georg Herman compiled and engraved the designs. The initial selection focuses on the early plates with evident counted cells. Later cutwork, mixed and uncertain plates are recorded in the ledger."
+  },
+  "overview": {
+    "archive_page_count": 72,
+    "eligible_design_pages": 9,
+    "archive_date_as_listed": "1625"
+  },
+  "references": [
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b10548044g",
+      "description": "In the collections of the Bibliothèque nationale de France. <br />Contact this institution for additional information about use permissions."
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/herman1625einnewbnfbtv1b10548044g",
+      "role": "exact source scan"
+    }
+  ]
+}
