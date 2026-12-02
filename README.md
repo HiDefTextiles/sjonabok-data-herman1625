@@ -1,6 +1,6 @@
 # Ein new Künstlich Modelbuch mitt Broser Mühe und Sonderm vleis auss ansehenlichen Frawen Zimern, auch sonsten bey andern Kunstreichen, Matronen und Jungfrawen zusammen cologirt und ins Küpfer gebracht durch Georg Herman : In Verlegung Balthasar Laymoyens Kunsthentlers in Nürnberg, anno 1625, cum priv. S. C. Mayest (1625)
 
-The [draft TXT gallery](https://sjonabok.github.io/sjonabok-data-herman1625/) contains 18 draft grids from 9 pages. The first-pass report covers all 72 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-herman1625/) contains 18 draft grids from 9 pages. The first-pass report covers all 72 scan pages. Candidate grid fit and motif boundaries still need review.
 
 Georg Herman compiled and engraved the designs. The initial selection focuses on the early plates with evident counted cells. Later cutwork, mixed and uncertain plates are recorded in the ledger.
 
