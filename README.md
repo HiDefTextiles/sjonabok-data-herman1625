@@ -6,7 +6,7 @@ Georg Herman compiled and engraved the designs. The initial selection focuses on
 
 [Scan and copy IDs](books/scans.csv) identify each physical copy and its scan. [Chart source links](books/chart_sources.csv) attach readings to the source page. Future scans of this edition can be added to the same tables using a different scan ID.
 
-We read the [Internet Archive scan](https://archive.org/details/herman1625einnewbnfbtv1b10548044g) through its page download endpoint, generally requesting scale 4. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/sjonabok/Sjonabok/tree/6b4f3183406563617712e04dfdfea71b070d9821/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid.
+We read the [Internet Archive scan](https://archive.org/details/herman1625einnewbnfbtv1b10548044g) through its page download endpoint, generally requesting scale 4. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/sjonabok/digitiser/tree/6b4f3183406563617712e04dfdfea71b070d9821/books/woodcut.py) produced counted-grid candidates. The chart ledger identifies the layout per grid.
 
 Public-domain designs. Source scans linked only. [Holding institution record](https://gallica.bnf.fr/ark:/12148/btv1b10548044g).
 
