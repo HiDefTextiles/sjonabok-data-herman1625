@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "dataset": "sjonabok-data-herman1625",
+  "dataset": "data-herman1625",
   "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b10548044g",
   "object": {
     "code": "herman1625",
